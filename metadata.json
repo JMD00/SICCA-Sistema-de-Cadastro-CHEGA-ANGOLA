@@ -1,0 +1,6 @@
+{
+  "name": "Cadastro CHEGA-ANGOLA",
+  "description": "Sistema oficial de registo de cidadãos por município e geração de fichas Relação Nominal dos Cidadãos Residentes exportáveis em PDF e Excel.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

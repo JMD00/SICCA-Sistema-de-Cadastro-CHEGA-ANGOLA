@@ -1,2 +1,20 @@
-# SICCA-Sistema-de-Cadastro-CHEGA-ANGOLA
-SICCA — Sistema de Cadastro CHEGA ANGOLA  Sistema de Cadastro (SICCA) do Projecto Político CHEGA ANGOLA. Plataforma digital destinada ao registo, organização, consulta e gestão centralizada de informações cadastrais, permitindo estruturar e acompanhar os processos de cadastramento de membros e a administração dos respectivos dados.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/837c79f2-f621-4f4c-8796-b1c6e6e91596
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
